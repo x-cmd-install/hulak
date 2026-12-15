@@ -37,7 +37,7 @@ Total: **60,952** lines of code across **355** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 96 · **Forks**: 7 · **Open issues**: 147 · **Contributors**: 5
+- **Stars**: 96 · **Forks**: 6 · **Open issues**: 147 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **60,952** lines of code across **355** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-15 | 1 | 16 | 0 | 11 | 4 | 118 |
-| last180d | 2026-06-17 | 6 | 27 | 0 | 16 | 5 | 164 |
-| 360d | 2025-12-19 | 20 | 106 | 0 | 86 | 23 | 509 |
-| last720d | 2024-12-24 | 33 | 127 | 0 | 111 | 25 | 1077 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 1 | 16 | 0 | 11 | 4 | 118 |
+| last180d | 2026-06-18 | 6 | 27 | 0 | 16 | 5 | 164 |
+| 360d | 2025-12-20 | 20 | 106 | 0 | 86 | 23 | 509 |
+| last720d | 2024-12-25 | 33 | 127 | 0 | 111 | 25 | 1077 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for hulak lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:24:38Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:07:28Z._
