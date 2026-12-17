@@ -47,12 +47,12 @@ Total: **60,952** lines of code across **355** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 1 | 16 | 0 | 11 | 4 | 118 |
-| last180d | 2026-06-19 | 6 | 27 | 0 | 16 | 5 | 164 |
-| 360d | 2025-12-21 | 20 | 106 | 0 | 86 | 23 | 509 |
-| last720d | 2024-12-26 | 33 | 127 | 0 | 111 | 25 | 1077 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-18 | 1 | 16 | 0 | 11 | 4 | 118 |
+| last180d | 2026-06-20 | 6 | 27 | 0 | 16 | 5 | 164 |
+| 360d | 2025-12-22 | 20 | 106 | 0 | 86 | 23 | 509 |
+| last720d | 2024-12-27 | 33 | 127 | 0 | 111 | 25 | 1075 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for hulak lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:41:00Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:00:11Z._
