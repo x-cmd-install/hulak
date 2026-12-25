@@ -41,18 +41,18 @@ Total: **60,952** lines of code across **355** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 132 · **Open PRs**: 0 · **Closed issues**: 122 · **Open issues**: 25 · **Commits**: 1316
+- **Releases**: 33 · **Merged PRs**: 132 · **Open PRs**: 0 · **Closed issues**: 124 · **Open issues**: 23 · **Commits**: 1316
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 1 | 16 | 0 | 11 | 4 | 118 |
-| last180d | 2026-06-27 | 6 | 26 | 0 | 16 | 5 | 162 |
-| 360d | 2025-12-29 | 20 | 106 | 0 | 86 | 23 | 509 |
-| last720d | 2025-01-03 | 33 | 127 | 0 | 111 | 25 | 1053 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 1 | 16 | 0 | 12 | 3 | 118 |
+| last180d | 2026-06-28 | 6 | 25 | 0 | 17 | 4 | 162 |
+| 360d | 2025-12-30 | 20 | 106 | 0 | 88 | 21 | 509 |
+| last720d | 2025-01-04 | 33 | 127 | 0 | 113 | 23 | 1051 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for hulak lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:17:26Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:17Z._
