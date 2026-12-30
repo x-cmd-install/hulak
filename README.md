@@ -14,11 +14,11 @@ x install hulak
 
 ## Code insight
 
-Total: **60,952** lines of code across **355** files in the top 5 languages.
+Total: **60,992** lines of code across **355** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 59,637 | 4,706 | 7,269 | 318 |
+| Go | 59,677 | 4,710 | 7,271 | 318 |
 | Json | 357 | 0 | 1 | 2 |
 | Zsh | 293 | 2 | 35 | 1 |
 | Yaml | 243 | 103 | 0 | 33 |
@@ -32,27 +32,27 @@ Total: **60,952** lines of code across **355** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.00` (2026-10-11)
-- **Last commit**: 2026-10-11
+- **Last commit**: 2026-12-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 96 · **Forks**: 6 · **Open issues**: 147 · **Contributors**: 5
+- **Stars**: 96 · **Forks**: 7 · **Open issues**: 147 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 132 · **Open PRs**: 0 · **Closed issues**: 124 · **Open issues**: 23 · **Commits**: 1316
+- **Releases**: 33 · **Merged PRs**: 133 · **Open PRs**: 1 · **Closed issues**: 125 · **Open issues**: 22 · **Commits**: 1317
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 16 | 0 | 12 | 3 | 0 |
-| last180d | 2026-07-02 | 5 | 25 | 0 | 17 | 4 | 0 |
-| 360d | 2026-01-03 | 20 | 106 | 0 | 88 | 21 | 0 |
-| last720d | 2025-01-08 | 33 | 127 | 0 | 113 | 23 | 1043 |
+| 30d | 2026-11-30 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-31 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-10-01 | 1 | 16 | 1 | 13 | 2 | 63 |
+| last180d | 2026-07-03 | 5 | 26 | 1 | 18 | 3 | 163 |
+| 360d | 2026-01-04 | 20 | 107 | 1 | 89 | 20 | 502 |
+| last720d | 2025-01-09 | 33 | 128 | 1 | 114 | 22 | 1043 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for hulak lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:21:50Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:36:02Z._
