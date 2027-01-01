@@ -14,12 +14,12 @@ x install hulak
 
 ## 代码洞察
 
-合计: **60,992** 行代码（覆盖前 5 种语言、共 **355** 个文件）。
+合计: **62,000** 行代码（覆盖前 5 种语言、共 **359** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 59,677 | 4,710 | 7,271 | 318 |
-| Json | 357 | 0 | 1 | 2 |
+| Go | 60,677 | 4,718 | 7,348 | 322 |
+| Json | 365 | 0 | 1 | 2 |
 | Zsh | 293 | 2 | 35 | 1 |
 | Yaml | 243 | 103 | 0 | 33 |
 | Bash | 135 | 2 | 8 | 1 |
@@ -31,8 +31,8 @@ x install hulak
 
 ## 发布
 
-- **最新版本**: `v0.4.00` (2026-10-11)
-- **最近提交**: 2026-12-29
+- **最新版本**: `v0.4.01` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 7 个
 
 ## 流行度
@@ -41,30 +41,30 @@ x install hulak
 
 ## 累计统计
 
-- **发布数**: 33 · **已合并 PR**: 133 · **开放 PR**: 1 · **已关闭 issue**: 125 · **开放 issue**: 22 · **提交数**: 1317
+- **发布数**: 34 · **已合并 PR**: 136 · **开放 PR**: 0 · **已关闭 issue**: 129 · **开放 issue**: 18 · **提交数**: 1322
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-10-02 | 1 | 8 | 1 | 5 | 2 | 63 |
-| last180d | 2026-07-04 | 5 | 26 | 1 | 18 | 3 | 163 |
-| 360d | 2026-01-05 | 20 | 105 | 1 | 87 | 20 | 502 |
-| last720d | 2025-01-10 | 33 | 128 | 1 | 114 | 22 | 1043 |
+| 30d | 2026-12-02 | 1 | 4 | 0 | 0 | 0 | 5 |
+| last60d | 2026-11-02 | 1 | 4 | 0 | 0 | 0 | 5 |
+| 90d | 2026-10-03 | 2 | 11 | 0 | 4 | 1 | 67 |
+| last180d | 2026-07-05 | 6 | 29 | 0 | 19 | 2 | 167 |
+| 360d | 2026-01-06 | 21 | 107 | 0 | 88 | 17 | 506 |
+| last720d | 2025-01-11 | 34 | 131 | 0 | 118 | 18 | 1045 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/xaaha/hulak/releases/download/v0.4.00/checksums.txt) | 591 B | `other` |
-| [hulak_0.4.00_Darwin_arm64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Darwin_arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
-| [hulak_0.4.00_Darwin_x86_64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Darwin_x86_64.tar.gz) | 5.9 MiB | `native/darwin/x64` |
-| [hulak_0.4.00_Linux_arm64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Linux_arm64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
-| [hulak_0.4.00_Linux_x86_64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Linux_x86_64.tar.gz) | 5.8 MiB | `native/linux/x64` |
-| [hulak_0.4.00_Windows_arm64.zip](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Windows_arm64.zip) | 5.3 MiB | `native/win/arm64` |
-| [hulak_0.4.00_Windows_x86_64.zip](https://github.com/xaaha/hulak/releases/download/v0.4.00/hulak_0.4.00_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/xaaha/hulak/releases/download/v0.4.01/checksums.txt) | 591 B | `other` |
+| [hulak_0.4.01_Darwin_arm64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Darwin_arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
+| [hulak_0.4.01_Darwin_x86_64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
+| [hulak_0.4.01_Linux_arm64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Linux_arm64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
+| [hulak_0.4.01_Linux_x86_64.tar.gz](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [hulak_0.4.01_Windows_arm64.zip](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
+| [hulak_0.4.01_Windows_x86_64.zip](https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ hulak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:33:56Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:07:15Z._
