@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.4.01"
   latestRelease: "v0.4.01"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:06:46Z
+  collectedAt: 2027-01-02T07:22:49Z
 timeline:
   created: 2024-02-19
   lastCommit: 2026-12-31
@@ -30,7 +30,7 @@ language:
 totalBytes: 2119566
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
     mergedPR: 4
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 5
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 4
     openPR: 0
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 5
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 11
     openPR: 0
@@ -54,7 +54,7 @@ recent:
     openIssue: 1
     commit: 67
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
     mergedPR: 29
     openPR: 0
@@ -62,7 +62,7 @@ recent:
     openIssue: 2
     commit: 167
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 21
     mergedPR: 107
     openPR: 0
@@ -70,13 +70,13 @@ recent:
     openIssue: 17
     commit: 506
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 34
     mergedPR: 131
     openPR: 0
     closedIssue: 118
     openIssue: 18
-    commit: 1045
+    commit: 1043
 total:
   release: 34
   mergedPR: 136
@@ -86,7 +86,7 @@ total:
   commit: 1322
 ---
 path: /home/runner/.x-repo/github.com/xaaha/hulak
-collectedAt: 2027-01-01T08:06:49Z
+collectedAt: 2027-01-02T07:22:51Z
 loc:
   Go:
     code: 60677
@@ -151,4 +151,4 @@ total:
 ---
 
 ---
-{"id":505701581,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLU6uc84eJGTN","tag_name":"v0.4.01","target_commitish":"main","name":"v0.4.01","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T18:12:59Z","updated_at":"2026-12-31T18:23:29Z","published_at":"2026-12-31T18:23:25Z","assets":[{"id":979560401,"node_id":"RA_kwDOLU6uc846YufR","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":591,"digest":"sha256:52acb0fe130353ae4f122861509f5d93538ce38ae4402c92652ff4fdd28fa37e","download_count":1,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560384,"node_id":"RA_kwDOLU6uc846YufA","name":"hulak_0.4.01_Darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5740482,"digest":"sha256:0383240045c9aef0e822e695e137f0b1add91037e7d8793871983bb78364c4c3","download_count":2,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560398,"node_id":"RA_kwDOLU6uc846YufO","name":"hulak_0.4.01_Darwin_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6243465,"digest":"sha256:d1e0f6fc9ee4cf36769c1816148eef0aace31a6312dcabdc96e601ff562b3417","download_count":1,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560295,"node_id":"RA_kwDOLU6uc846Yudn","name":"hulak_0.4.01_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5521173,"digest":"sha256:ae979a1ed93148a8052e1296cf60ba17424c1ccae44d29ad7eb359a669ead1af","download_count":3,"created_at":"2026-12-31T18:23:22Z","updated_at":"2026-12-31T18:23:22Z"},{"id":979560283,"node_id":"RA_kwDOLU6uc846Yudb","name":"hulak_0.4.01_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6137525,"digest":"sha256:9401f6cc3b1e96aa15b80e19ac67139e5bd9670ab700f4cf967ba1ba24db543e","download_count":6,"created_at":"2026-12-31T18:23:21Z","updated_at":"2026-12-31T18:23:23Z"},{"id":979560296,"node_id":"RA_kwDOLU6uc846Yudo","name":"hulak_0.4.01_Windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":5616960,"digest":"sha256:e4798c390dfd571735c670c7c224daa980a2ac39600984024ee596bc90007d48","download_count":1,"created_at":"2026-12-31T18:23:22Z","updated_at":"2026-12-31T18:23:23Z"},{"id":979560284,"node_id":"RA_kwDOLU6uc846Yudc","name":"hulak_0.4.01_Windows_x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6327330,"digest":"sha256:6bed0ab0c62232f117ab418c52c10d713585f5b9ded97d076f25ee65888162c3","download_count":1,"created_at":"2026-12-31T18:23:21Z","updated_at":"2026-12-31T18:23:23Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v0.4.01 -->\n\n## What's Changed\n### Other\n* fix(graphql): avoid duplicating file path in process warnings by @DBrotkatze in https://github.com/xaaha/hulak/pull/284\n* feat: fill {name} url placeholders from urlpath (#63) by @xaaha in https://github.com/xaaha/hulak/pull/285\n* fix(secrets): delete the plaintext edit file on SIGINT and SIGTERM (#178) by @xaaha in https://github.com/xaaha/hulak/pull/287\n* fix(graphql): copy the parent request when the explorer opens and keep urlparams and urlpath (#277) by @xaaha in https://github.com/xaaha/hulak/pull/286\n\n## New Contributors\n* @DBrotkatze made their first contribution in https://github.com/xaaha/hulak/pull/284\n\n**Full Changelog**: https://github.com/xaaha/hulak/compare/v0.4.00...v0.4.01\n","mentions_count":2}
+{"id":505701581,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLU6uc84eJGTN","tag_name":"v0.4.01","target_commitish":"main","name":"v0.4.01","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T18:12:59Z","updated_at":"2026-12-31T18:23:29Z","published_at":"2026-12-31T18:23:25Z","assets":[{"id":979560401,"node_id":"RA_kwDOLU6uc846YufR","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":591,"digest":"sha256:52acb0fe130353ae4f122861509f5d93538ce38ae4402c92652ff4fdd28fa37e","download_count":2,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560384,"node_id":"RA_kwDOLU6uc846YufA","name":"hulak_0.4.01_Darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5740482,"digest":"sha256:0383240045c9aef0e822e695e137f0b1add91037e7d8793871983bb78364c4c3","download_count":4,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560398,"node_id":"RA_kwDOLU6uc846YufO","name":"hulak_0.4.01_Darwin_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6243465,"digest":"sha256:d1e0f6fc9ee4cf36769c1816148eef0aace31a6312dcabdc96e601ff562b3417","download_count":1,"created_at":"2026-12-31T18:23:23Z","updated_at":"2026-12-31T18:23:24Z"},{"id":979560295,"node_id":"RA_kwDOLU6uc846Yudn","name":"hulak_0.4.01_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5521173,"digest":"sha256:ae979a1ed93148a8052e1296cf60ba17424c1ccae44d29ad7eb359a669ead1af","download_count":4,"created_at":"2026-12-31T18:23:22Z","updated_at":"2026-12-31T18:23:22Z"},{"id":979560283,"node_id":"RA_kwDOLU6uc846Yudb","name":"hulak_0.4.01_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6137525,"digest":"sha256:9401f6cc3b1e96aa15b80e19ac67139e5bd9670ab700f4cf967ba1ba24db543e","download_count":9,"created_at":"2026-12-31T18:23:21Z","updated_at":"2026-12-31T18:23:23Z"},{"id":979560296,"node_id":"RA_kwDOLU6uc846Yudo","name":"hulak_0.4.01_Windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":5616960,"digest":"sha256:e4798c390dfd571735c670c7c224daa980a2ac39600984024ee596bc90007d48","download_count":1,"created_at":"2026-12-31T18:23:22Z","updated_at":"2026-12-31T18:23:23Z"},{"id":979560284,"node_id":"RA_kwDOLU6uc846Yudc","name":"hulak_0.4.01_Windows_x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6327330,"digest":"sha256:6bed0ab0c62232f117ab418c52c10d713585f5b9ded97d076f25ee65888162c3","download_count":5,"created_at":"2026-12-31T18:23:21Z","updated_at":"2026-12-31T18:23:23Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v0.4.01 -->\n\n## What's Changed\n### Other\n* fix(graphql): avoid duplicating file path in process warnings by @DBrotkatze in https://github.com/xaaha/hulak/pull/284\n* feat: fill {name} url placeholders from urlpath (#63) by @xaaha in https://github.com/xaaha/hulak/pull/285\n* fix(secrets): delete the plaintext edit file on SIGINT and SIGTERM (#178) by @xaaha in https://github.com/xaaha/hulak/pull/287\n* fix(graphql): copy the parent request when the explorer opens and keep urlparams and urlpath (#277) by @xaaha in https://github.com/xaaha/hulak/pull/286\n\n## New Contributors\n* @DBrotkatze made their first contribution in https://github.com/xaaha/hulak/pull/284\n\n**Full Changelog**: https://github.com/xaaha/hulak/compare/v0.4.00...v0.4.01\n","mentions_count":2}

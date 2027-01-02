@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 591,
       "digest": "sha256:52acb0fe130353ae4f122861509f5d93538ce38ae4402c92652ff4fdd28fa37e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T18:23:23Z",
       "updated_at": "2026-12-31T18:23:24Z",
       "browser_download_url": "https://github.com/xaaha/hulak/releases/download/v0.4.01/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5740482,
       "digest": "sha256:0383240045c9aef0e822e695e137f0b1add91037e7d8793871983bb78364c4c3",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-31T18:23:23Z",
       "updated_at": "2026-12-31T18:23:24Z",
       "browser_download_url": "https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5521173,
       "digest": "sha256:ae979a1ed93148a8052e1296cf60ba17424c1ccae44d29ad7eb359a669ead1af",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-31T18:23:22Z",
       "updated_at": "2026-12-31T18:23:22Z",
       "browser_download_url": "https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6137525,
       "digest": "sha256:9401f6cc3b1e96aa15b80e19ac67139e5bd9670ab700f4cf967ba1ba24db543e",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-31T18:23:21Z",
       "updated_at": "2026-12-31T18:23:23Z",
       "browser_download_url": "https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Linux_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6327330,
       "digest": "sha256:6bed0ab0c62232f117ab418c52c10d713585f5b9ded97d076f25ee65888162c3",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-31T18:23:21Z",
       "updated_at": "2026-12-31T18:23:23Z",
       "browser_download_url": "https://github.com/xaaha/hulak/releases/download/v0.4.01/hulak_0.4.01_Windows_x86_64.zip"
